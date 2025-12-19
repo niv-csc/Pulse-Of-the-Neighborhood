@@ -1,0 +1,14 @@
+:root { --bg:#f7efe3; --ink:#3b2f2f; --panel:#fff7ea; --accent:#f2b885; }
+html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font-family: 'Nunito', system-ui; }
+#map { position:fixed; inset:0; }
+#avatarLayer { position:fixed; inset:0; pointer-events:none; }
+.screen { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.title { font-size:2rem; margin-bottom:1rem; }
+.btn { padding:12px 18px; border:none; border-radius:12px; background:var(--accent); color:#fff; box-shadow:0 4px rgba(0,0,0,0.1); }
+.panel { position:fixed; left:12px; bottom:12px; background:var(--panel); border-radius:16px; padding:12px 14px; }
+#score { position:fixed; right:12px; top:12px; background:var(--panel); padding:8px 12px; border-radius:14px; }
+.bubble { position:fixed; left:50%; top:12px; transform:translateX(-50%); background:#fff; border-radius:16px; padding:8px 12px; opacity:0; }
+.hidden { display:none; }
+.bg-anim { position:absolute; inset:0; background:linear-gradient(120deg,#f9d7b3,#cde6f5,#f7efe3); animation: hue 12s ease-in-out infinite alternate; }
+@keyframes hue { from { filter:hue-rotate(0deg); } to { filter:hue-rotate(35deg); } }
+

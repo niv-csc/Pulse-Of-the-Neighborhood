@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Neighborhood Pulse</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://unpkg.com/maplibre-gl@3.6.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script src="https://unpkg.com/maplibre-gl@3.6.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/mapillary-js@4.0.0/dist/mapillary.css" />
+  <script src="https://unpkg.com/mapillary-js@4.0.0/dist/mapillary.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="startScreen" class="screen">
+    <div class="title">Neighborhood Pulse</div>
+    <button id="playBtn" class="btn">▶ Play</button>
+    <div class="bg-anim"></div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="score">Score: 0</div>
+    <div id="insight" class="bubble"></div>
+    <div id="npcPanel" class="panel"></div>
+    <div id="hintBook" class="panel">
+      <h3>📖 Hint Book</h3>
+      <ul>
+        <li>Flood: head to higher ground.</li>
+        <li>Night: stay on lit streets.</li>
+        <li>Trust: officials & volunteers.</li>
+      </ul>
+    </div>
+    <div id="controls">
+      <button data-mode="clear" class="btn">☀️ Clear</button>
+      <button data-mode="flood" class="btn">🌊 Flood</button>
+      <button data-mode="night" class="btn">🌙 Night</button>
+      <button id="helpMode" class="btn">🆘 Help</button>
+    </div>
+  </div>
+
+  <div id="map"></div>
+  <canvas id="avatarLayer"></canvas>
+  <div id="streetview" style="width:100%; height:400px; margin-top:10px;"></div>
+  <div id="summary" class="hidden"></div>
+
+  <audio id="music" loop>
+    <source src="assets/audio/day.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="main.js"></script>
+</body>
+</html>
+
